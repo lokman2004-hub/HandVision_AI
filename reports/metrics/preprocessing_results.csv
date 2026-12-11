@@ -1,0 +1,4 @@
+method,sum,count,mean,detection_rate
+standard,174,500,0.348,34.8
+clahe,128,500,0.256,25.6
+histogram,40,500,0.08,8.0

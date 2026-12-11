@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/raw/
+data/processed/
+data/custom/
+
+# Models
+*.joblib
+*.pkl
+*.task
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+.streamlit/secrets.toml

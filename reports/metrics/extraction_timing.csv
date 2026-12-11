@@ -1,0 +1,4 @@
+phase,workers,frames_at_end,elapsed_seconds_from_progress
+base_initial,1,2512,133
+base_resume,3,20000,253
+fallback,4,4315,98

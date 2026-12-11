@@ -1,0 +1,163 @@
+{
+  "name": "random_forest",
+  "classes": [
+    "01_palm",
+    "02_l",
+    "03_fist",
+    "04_fist_moved",
+    "05_thumb",
+    "06_index",
+    "07_ok",
+    "08_palm_moved",
+    "09_c",
+    "10_down"
+  ],
+  "feature_order": [
+    "x00",
+    "y00",
+    "z00",
+    "x01",
+    "y01",
+    "z01",
+    "x02",
+    "y02",
+    "z02",
+    "x03",
+    "y03",
+    "z03",
+    "x04",
+    "y04",
+    "z04",
+    "x05",
+    "y05",
+    "z05",
+    "x06",
+    "y06",
+    "z06",
+    "x07",
+    "y07",
+    "z07",
+    "x08",
+    "y08",
+    "z08",
+    "x09",
+    "y09",
+    "z09",
+    "x10",
+    "y10",
+    "z10",
+    "x11",
+    "y11",
+    "z11",
+    "x12",
+    "y12",
+    "z12",
+    "x13",
+    "y13",
+    "z13",
+    "x14",
+    "y14",
+    "z14",
+    "x15",
+    "y15",
+    "z15",
+    "x16",
+    "y16",
+    "z16",
+    "x17",
+    "y17",
+    "z17",
+    "x18",
+    "y18",
+    "z18",
+    "x19",
+    "y19",
+    "z19",
+    "x20",
+    "y20",
+    "z20",
+    "wrist_x",
+    "wrist_y",
+    "palm_size"
+  ],
+  "representation": "combined",
+  "normalization": "poignet, aspect, paume, miroir",
+  "preprocessing": {
+    "method": "standard",
+    "crop": true,
+    "confidence": 0.1,
+    "variant": "rotations_010",
+    "rotations": [
+      1,
+      3,
+      2
+    ],
+    "landmarker_sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+    "fallback": {
+      "confidence": 0.035,
+      "profiles": [
+        [
+          0.75,
+          1.0,
+          [
+            0,
+            45,
+            -45,
+            90,
+            -90,
+            135,
+            -135,
+            180
+          ]
+        ],
+        [
+          0.55,
+          1.2,
+          [
+            0,
+            45,
+            -45,
+            90,
+            -90,
+            135,
+            -135,
+            180
+          ]
+        ]
+      ]
+    }
+  },
+  "hyperparameters": {
+    "max_depth": null,
+    "max_features": 0.5,
+    "min_samples_leaf": 4,
+    "min_samples_split": 6,
+    "n_estimators": 120
+  },
+  "threshold": 0.35,
+  "validation": {
+    "accuracy": 0.6346456692913386,
+    "precision_macro": 0.6355053017076167,
+    "recall_macro": 0.6409282534876777,
+    "f1_macro": 0.6202457613465333,
+    "f1_weighted": 0.6218170291242864
+  },
+  "validation_system": {
+    "accuracy": 0.587,
+    "precision_macro": 0.6653358534318774,
+    "recall_macro": 0.587,
+    "f1_macro": 0.6095281008073974,
+    "f1_weighted": 0.6095281008073973
+  },
+  "cv_f1_macro": 0.6068459524489143,
+  "training_seconds": 281.01793587504653,
+  "inference_ms_per_sample": 0.00782668397436774,
+  "bytes": 2991289,
+  "feature_digest": "af5137573c559b16c9b3b4748f9c34bc022b5ffef06df94c4feb571040fda7f2",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "mediapipe": "1.3.0",
+    "numpy": "2.4.6",
+    "opencv-python": "5.1.0.95"
+  }
+}
